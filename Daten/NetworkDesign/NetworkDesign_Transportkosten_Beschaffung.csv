@@ -1,0 +1,26 @@
+Beschaffungsmarkt;Produktionsstandort;Transportkosten
+Afrika;Charleston;8
+Afrika;Curitiba;6
+Afrika;Hamburg;6
+Afrika;Quanzhou;6
+Afrika;East London;1
+Asien;Charleston;9
+Asien;Curitiba;10
+Asien;Hamburg;8
+Asien;Quanzhou;1
+Asien;East London;6
+Europa;Charleston;5
+Europa;Curitiba;7
+Europa;Hamburg;1
+Europa;Quanzhou;8
+Europa;East London;6
+Südamerika;Charleston;5
+Südamerika;Curitiba;1
+Südamerika;Hamburg;7
+Südamerika;Quanzhou;10
+Südamerika;East London;6
+USA;Charleston;1
+USA;Curitiba;5
+USA;Hamburg;5
+USA;Quanzhou;9
+USA;East London;8
