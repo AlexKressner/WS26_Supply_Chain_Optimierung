@@ -1,0 +1,10 @@
+# Optimierung (SCIP-Solver, inkl. Binaries)
+pyscipopt
+# Datenverarbeitung & Visualisierung
+pandas
+numpy
+matplotlib
+# Machine Learning (Intro_ML)
+scikit-learn
+# Jupyter-Kernel für VS Code / Notebooks
+ipykernel
